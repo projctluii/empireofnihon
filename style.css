@@ -1,0 +1,416 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1a1a40, #050512);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  position: sticky;
+  top: 0;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(10px);
+  z-index: 100;
+}
+
+.logo {
+  font-size: 1.8rem;
+}
+
+.logo span {
+  color: #00ffcc;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #00ffcc;
+}
+
+.login-btn {
+  border: 1px solid #00ffcc;
+  padding: 6px 14px;
+  border-radius: 20px;
+}
+
+/* HERO */
+.hero {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-content h2 {
+  font-size: 4rem;
+  letter-spacing: 2px;
+}
+
+.hero-content span {
+  color: #00ffcc;
+  text-shadow: 0 0 20px #00ffcc;
+}
+
+.hero-content p {
+  margin: 20px 0;
+  opacity: 0.85;
+}
+
+.hero-buttons button {
+  padding: 14px 35px;
+  margin: 10px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.primary {
+  background: #00ffcc;
+  color: #000;
+}
+
+.secondary {
+  background: transparent;
+  border: 1px solid #00ffcc;
+  color: #00ffcc;
+}
+
+.hero-glow {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  background: #00ffcc;
+  filter: blur(200px);
+  z-index: -1;
+}
+
+/* FEATURES */
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  padding: 60px;
+}
+
+.feature-card {
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.4s;
+}
+
+.feature-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px rgba(0,255,204,0.4);
+}
+
+/* FEATURED GAMES */
+.featured {
+  padding: 80px 50px;
+  text-align: center;
+}
+
+.featured h2 {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.game-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 35px;
+}
+
+.game-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.game-card img {
+  width: 100%;
+  transition: 0.4s;
+}
+
+.game-card:hover img {
+  transform: scale(1.1);
+}
+
+.game-card h4 {
+  padding: 15px;
+  background: rgba(0,0,0,0.6);
+}
+
+.game-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,255,204,0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  opacity: 0;
+  transition: 0.4s;
+}
+
+.game-card:hover .game-overlay {
+  opacity: 1;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.6;
+}
+
+/* ACTIVE NAV */
+nav a.active {
+  color: #00ffcc;
+}
+
+/* PAGE HERO */
+.page-hero {
+  padding: 120px 40px 80px;
+  text-align: center;
+}
+
+.page-hero h2 {
+  font-size: 3rem;
+  letter-spacing: 2px;
+}
+
+.page-hero span {
+  color: #00ffcc;
+  text-shadow: 0 0 20px #00ffcc;
+}
+
+.page-hero p {
+  opacity: 0.8;
+  margin-top: 10px;
+}
+
+/* GAMES SECTION */
+.games-section {
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.games-section .game-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s;
+}
+
+.games-section .game-card.large {
+  grid-column: span 2;
+}
+
+.games-section .game-card:hover {
+  transform: translateY(-12px) scale(1.03);
+  box-shadow: 0 30px 60px rgba(0,255,204,0.3);
+}
+
+.games-section img {
+  width: 100%;
+  display: block;
+}
+
+.games-section .info {
+  padding: 20px;
+}
+
+.games-section h3 {
+  color: #00ffcc;
+  margin-bottom: 10px;
+}
+
+.games-section button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  border-radius: 20px;
+  background: #00ffcc;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.games-section button:hover {
+  background: white;
+}
+
+/* COMMUNITY */
+.community-section {
+  padding: 60px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+.community-card {
+  background: rgba(255,255,255,0.08);
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.4s;
+}
+
+.community-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 0 30px rgba(0,255,204,0.4);
+}
+
+/* CONTACT */
+.contact-section {
+  display: flex;
+  justify-content: center;
+  padding: 40px;
+}
+
+.glass-form {
+  background: rgba(255,255,255,0.1);
+  padding: 30px;
+  border-radius: 20px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.glass-form input,
+.glass-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  border: none;
+}
+
+/* AUTH (LOGIN & REGISTER) */
+.auth-bg {
+  background: radial-gradient(circle, #0f2027, #050512);
+  min-height: 100vh;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.auth-box {
+  background: rgba(255,255,255,0.1);
+  padding: 40px;
+  border-radius: 25px;
+  width: 90%;
+  max-width: 350px;
+  text-align: center;
+}
+
+.auth-box h2 {
+  margin-bottom: 20px;
+  color: #00ffcc;
+}
+
+.auth-box input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 15px;
+  border: none;
+}
+
+.auth-box button {
+  width: 100%;
+  padding: 12px;
+  background: #00ffcc;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.auth-box a {
+  color: #00ffcc;
+}
+
+/* PROFILE PAGE */
+.profile-section {
+  padding: 60px;
+  display: grid;
+  gap: 40px;
+  justify-content: center;
+}
+
+.profile-card {
+  background: rgba(255,255,255,0.1);
+  padding: 40px;
+  border-radius: 25px;
+  text-align: center;
+  max-width: 350px;
+  margin: auto;
+}
+
+.avatar {
+  font-size: 4rem;
+  background: rgba(0,255,204,0.2);
+  border-radius: 50%;
+  width: 120px;
+  height: 120px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rank {
+  opacity: 0.8;
+  margin-top: 5px;
+}
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 20px;
+}
+
+.stat {
+  background: rgba(255,255,255,0.08);
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+}
+
+/* SCROLL ANIMATION */
+.reveal {
+  opacity: 0;
+  transform: translateY(60px);
+  transition: 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
